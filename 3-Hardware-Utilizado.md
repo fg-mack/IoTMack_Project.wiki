@@ -14,6 +14,7 @@ O microchip ESP8266 possui embarcado um microcontrolador, com sua comunicação 
 O cooler ventilador é dispositivo eletromecânico capaz de converter energia em movimento para a produção da circulação do vento em uma direção específica. No projeto será utilizado como atuador que será acionado ao atingir parâmetros definidos por código, deste modo fará com que a temperatura abaixe e o ambiente monitorado pelo sensor seja controlado.
  
 **Sensor DHT22**
+
 O Sensor DHT22 tem papel fundamental na identificação da umidade e temperatura do ar, este funciona com duas placas separadas e com um filme que é por onde a umidade é captada, desta forma, é criada uma alteração na tensão entre as duas placas, que será posteriormente convertida para a leitura de forma digital.
 
 **Resistor (4.7K ~ 10K e 2,2K)**
