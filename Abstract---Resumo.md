@@ -1,0 +1,5 @@
+Abstract. This article describes the use of Arduino UNO R3 in conjunction with temperature sensor for modulating a fan (device to convert electrical energy into mechanical energy to provide rotation in its axis). The project makes use of the MQTT protocol for the communication. In terms of hardware, beside the use of Arduino, was used an ESP8266 module as a Wi-Fi transceiver for the Arduino.
+The main objective for the project is the measurement of the temperature and humidity, which will be responsible for triggering the fan.
+Resumo. 
+Esse artigo descreve o uso do Arduino UNO R3 em conjunto com sensor de temperatura, para modulação de uma ventoinha (dispositivo para converter energia elétrica em energia mecânica para fornecer rotação em seu eixo). O projeto utiliza o protocolo MQTT para comunicação. Como hardware, além do Arduino, foi utilizado um módulo ESP8266 serial, como transceptor Wi-Fi para o Arduino.
+O principal objetivo desse projeto é a medição da temperatura e umidade, que será responsável pelo acionamento da ventoinha.
