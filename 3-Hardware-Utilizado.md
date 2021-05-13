@@ -31,6 +31,7 @@ O transistor é um dispositivo semicondutor, utilizado para troca e amplificaç�
 O transistor é composto majoritariamente por silício e germânio e possui três terminais de conexão, base, coletor e emissor.
 No projeto, o transistor será utilizado para controle de potência e chaveamento do motor, uma vez que o Arduíno não fornece alta corrente em seus pinos I/O.
  
+
 **Diodo 1N4148**
 
 O diodo é um componente eletrônico que permite a passagem da corrente elétrica num único sentido. O diodo é um componente com 2 terminais, onde o próprio símbolo esquemático indica qual é a polaridade. Nos diodos a corrente flui do anodo para o catodo. No projeto o diodo terá como função, proteger o circuito contra tensão reversa proveniente do motor.
