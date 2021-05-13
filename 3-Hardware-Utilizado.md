@@ -22,9 +22,11 @@ O Sensor DHT22 tem papel fundamental na identificação da umidade e temperatura
 Os resistores no projeto, serão utilizados para o controle da passagem de corrente elétrica. Convertendo a energia elétrica em energia térmica.
 
 **Protoboard**
+
 O protoboard é uma placa de prototipagem utilizada para ensaio e simulação e sistemas eletrônicos. Será utilizada no projeto para conexão dos componentes de para que estes comuniquem efetivamente. Como característica a protoboard possuí furos conectados por trilas que possibilitam que demais furos estejam conectados, simulando uma placa eletrônica.
 
 **Transistor TIP41**
+
 O transistor é um dispositivo semicondutor, utilizado para troca e amplificação de sinais eletrônicos e potência elétrica.
 O transistor é composto majoritariamente por silício e germânio e possui três terminais de conexão, base, coletor e emissor.
 No projeto, o transistor será utilizado para controle de potência e chaveamento do motor, uma vez que o Arduíno não fornece alta corrente em seus pinos I/O.
